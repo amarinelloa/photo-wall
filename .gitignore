@@ -1,0 +1,6 @@
+/photos
+.venv/
+venv/
+__pycache__/
+.DS_Store
+.claude/
